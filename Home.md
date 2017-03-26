@@ -1,0 +1,1 @@
+**Spartan** is a fitness website, as the final project of CS5610 Web Development.
