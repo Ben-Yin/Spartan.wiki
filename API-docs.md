@@ -1,10 +1,10 @@
 # User API
 * [createUser](#createuser)
 * [findUserByCredential](#finduserbycredential)
-* findUserByUsername
-* findUserById
-* updateUser
-* deleteUser
+* [findUserByUsername](#finduserbyusername)
+* [findUserById](finduserbyid)
+* [updateUser](updateuser)
+* [deleteUser](deleteuser)
 
 ## createUser
 * Method: POST
