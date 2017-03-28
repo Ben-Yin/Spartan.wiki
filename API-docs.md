@@ -12,25 +12,25 @@
 
 ### createUser
 * Method: POST
-* URL: /api/user
+* URL: `/api/user`
 
 ### findUserByCredential
 * Method: GET
-* URL: /api/user?username=username&password=password
+* URL: `/api/user?username=username&password=password`
 
 ### findUserByUsername
 * Method: GET
-* URL: /api/user?username=username
+* URL: `/api/user?username=username`
 
 ### findUserById
 * Method: GET
-* URL: /api/user/userId
+* URL: `/api/user/userId`
 
 ### updateUser
 * Method: PUT
-* URL: /api/user/userId
+* URL: `/api/user/userId`
 
 ### deleteUser
 * Method: DELETE
-* URL: /api/user/userId
+* URL: `/api/user/userId`
 
