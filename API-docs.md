@@ -6,9 +6,9 @@
 * [createUser](#createuser)
 * [findUserByCredential](#finduserbycredential)
 * [findUserByUsername](#finduserbyusername)
-* [findUserById](finduserbyid)
-* [updateUser](updateuser)
-* [deleteUser](deleteuser)
+* [findUserById](#finduserbyid)
+* [updateUser](#updateuser)
+* [deleteUser](#deleteuser)
 
 ## createUser
 * Method: POST
