@@ -1,5 +1,5 @@
 # User API
-* createUser
+* [createUser](#createUser)
 * findUserByCredential
 * findUserByUsername
 * findUserById
