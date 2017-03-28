@@ -15,6 +15,7 @@ User model save the user personal information.
 * age: `Number`
 * weight: `Number`
 * height: `Number`
+* memberShip: `String`
 
 ## Admin Model
 
