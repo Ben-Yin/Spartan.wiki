@@ -1,3 +1,7 @@
+# API List
+* [User API](#user-api)
+* [Admin API](#admin-api)
+
 # User API
 * [createUser](#createuser)
 * [findUserByCredential](#finduserbycredential)
