@@ -2,7 +2,7 @@
 * [User API](#user-api)
 * [Admin API](#admin-api)
 
-# User API
+## User API
 * [createUser](#createuser)
 * [findUserByCredential](#finduserbycredential)
 * [findUserByUsername](#finduserbyusername)
@@ -10,27 +10,27 @@
 * [updateUser](#updateuser)
 * [deleteUser](#deleteuser)
 
-## createUser
+### createUser
 * Method: POST
 * URL: /api/user
 
-## findUserByCredential
+### findUserByCredential
 * Method: GET
 * URL: /api/user?username=username&password=password
 
-## findUserByUsername
+### findUserByUsername
 * Method: GET
 * URL: /api/user?username=username
 
-## findUserById
+### findUserById
 * Method: GET
 * URL: /api/user/userId
 
-## updateUser
+### updateUser
 * Method: PUT
 * URL: /api/user/userId
 
-## deleteUser
+### deleteUser
 * Method: DELETE
 * URL: /api/user/userId
 
