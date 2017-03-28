@@ -1,6 +1,6 @@
 # User API
-* [createUser](#createUser)
-* findUserByCredential
+* [createUser](#createuser)
+* [findUserByCredential](#finduserbycredential)
 * findUserByUsername
 * findUserById
 * updateUser
