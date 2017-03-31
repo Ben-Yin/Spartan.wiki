@@ -32,6 +32,7 @@ Post model save the post information, including the comments and likes.
 Blog model save the blog article information, including the comments and likes.
 * _blogger: `String`, refer to `userId` of [user](#user-model)
 * content: `String`
+* category: `String`
 * likes: an `Array` of `String`, refer to `userId` of [user](#user-model)
 * comments: an `Array` of `String`, refer to `commentId` of [comment](#comment-model)
 * postDate: `Date`
