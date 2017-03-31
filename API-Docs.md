@@ -67,7 +67,7 @@ Pass `userId` in the URL
 
 ### findTrendingBlogs
 * Method: GET
-* URL: `/api/trending/blog?blogNum=blogNum`
+* URL: `/api/trend/blog?blogNum=blogNum`
 Pass `blogNum` as the parameter of request
 
 ### updateBlog
