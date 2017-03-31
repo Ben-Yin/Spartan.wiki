@@ -70,6 +70,11 @@ Pass `userId` in the URL
 * URL: `/api/trend/blog?blogNum=blogNum`
 Pass `blogNum` as the parameter of request
 
+### findBlogsByCategory
+* Method: GET
+* URL: `/api/blog?category=category`
+Pass `category` in the URL
+
 ### updateBlog
 * Method: PUT
 * URL: `/api/blog/:blogId`
