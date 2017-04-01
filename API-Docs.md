@@ -52,8 +52,8 @@ Pass `userId` in the URL
 
 ### createBlog
 * Method: POST
-* URL: `/api/blog`
-Pass a `blog object` as the request body.
+* URL: `/api/user/:userId/blog`
+Pass a `blog object` as the request bod, and `userId` in the URL
 
 ### findBlogById
 * Method: GET
