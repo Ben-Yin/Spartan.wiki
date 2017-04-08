@@ -23,7 +23,7 @@ User model save the user personal information.
 Post model save the post information, including the comments and likes.
 * _poster: `String`, refer to `userId` of [user](#user-model)
 * content: `String`
-* postType: `"public"`, `"private"` or `"group"`
+* imageUrl: `String`
 * likes: an `Array` of `String`, refer to `userId` of [user](#user-model)
 * comments: an `Array` of `String`, refer to `commentId` of [comment](#comment-model)
 * postDate: `Date`
