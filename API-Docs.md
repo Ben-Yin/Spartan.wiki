@@ -87,5 +87,5 @@ Pass `blogId` in the URL
 
 ### addCommentForBlog
 * Method: POST
-* URL: `/api/user/:userId/blog/:blogId/comment`
-Pass a `comment object` as the request body, and `blogId`, `userId` in the URL
+* URL: `/api/blog/:blogId/comment`
+Pass a `comment object` as the request body, and `blogId` in the URL
